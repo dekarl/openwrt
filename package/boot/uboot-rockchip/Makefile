@@ -247,6 +247,7 @@ define U-Boot/rock-3c-rk3566
   $(U-Boot/rk3566/Default)
   NAME:=ROCK 3C
   BUILD_DEVICES:= \
+    bobber_bobcat-29x \
     radxa_rock-3c
 endef
 

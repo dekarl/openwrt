@@ -63,6 +63,17 @@ define Device/armsom_sige7
 endef
 TARGET_DEVICES += armsom_sige7
 
+define Device/bobber_bobcat-29x
+  $(Device/rk3566)
+  DEVICE_VENDOR := Bobber
+  DEVICE_MODEL := Bobcat-29X
+  DEVICE_DTS := rk3566-bobcat-29x
+  DEVICE_DTS_DIR := ../dts
+  UBOOT_DEVICE_NAME := rock-3c-rk3566
+  DEVICE_PACKAGES := kmod-usb-net-cdc-ncm kmod-usb-net-rndis
+endef
+TARGET_DEVICES += bobber_bobcat-29x
+
 define Device/firefly_roc-rk3328-cc
   $(Device/rk3328)
   DEVICE_VENDOR := Firefly
